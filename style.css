@@ -1,0 +1,116 @@
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f1ea;
+    color: #2c3e50;
+    font-family: 'Georgia', serif; /* Fonte elegante para Lore */
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+.main-header {
+    background-color: #1a1a1a;
+    color: #d3bc8e;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid #b8860b;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Container Principal */
+.content-wrapper {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Cards das Biografias */
+.arconte-bio {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.arconte-bio:hover {
+    transform: translateY(-5px);
+}
+
+.bio-header h2 {
+    color: #1a1a1a;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.title {
+    display: block;
+    color: #888;
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Cores Temáticas dos Elementos */
+.bio-geo { border-left: 8px solid #f1c40f; }   /* Geo - Amarelo */
+.bio-electro { border-left: 8px solid #9b59b6; } /* Electro - Roxo */
+.bio-pyro { border-left: 8px solid #e74c3c; }   /* Pyro - Vermelho */
+.bio-hydro { border-left: 8px solid #3498db; }  /* Hydro - Azul */
+.bio-dendro { border-left: 8px solid #2ecc71; } /* Dendro - Verde */
+.bio-anemo { border-left: 8px solid #1abc9c; }  /* Anemo - Ciano */
+
+/* Seção de Comparação Final */
+.comparativo {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 60px;
+    border: 2px solid #d3bc8e;
+}
+
+.comparativo h2 {
+    color: #d3bc8e;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.rank-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.rank-badge {
+    background: #d3bc8e;
+    color: #1a1a1a;
+    padding: 4px 12px;
+    font-weight: bold;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+}
